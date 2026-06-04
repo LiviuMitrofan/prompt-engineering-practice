@@ -1,0 +1,9 @@
+# Core
+langchain
+langchain-core
+pydantic
+
+# Azure OpenAI (cognitiveservices.azure.com endpoint)
+langchain-openai
+
+python-dotenv
